@@ -41,3 +41,5 @@ Hand in with `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`.
 Logic tests: `node tests/moonpawn-logic.test.mjs`.
 
 MIT licensed. Original names, art and sounds; no commercial game copied.
+
+Smoke test (18 Dec 2026): cold offline open of game/index.html, console 0 errors, zero external network; win run to VICTORY, lose run to DEFEAT, spam pawn/redeem/deploy/end-turn 30x with no softlock; restart resets run state and seed to moon 1 without refresh.
